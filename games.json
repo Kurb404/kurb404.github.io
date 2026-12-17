@@ -1605,15 +1605,11 @@
   },
     {
     "title": "Grand Theft Auto IV",
-    "tier": "tasty"
+    "tier": "like"
   },
   {
     "title": "Game Quest: The Backlog Battler",
     "tier": "comesoon"
-  },
-  {
-    "title": "Grand theft Auto VI",
-    "tier": "current"
   },
   {
     "title": "Greetings from El Rey",
@@ -1684,10 +1680,6 @@
     "tier": "tasty"
   },
   {
-    "title": "Nier: Automata",
-    "tier": "playsoon"
-  },
-  {
     "title": "High on Life",
     "tier": "playsoon"
   },
@@ -1705,10 +1697,6 @@
   },
   {
     "title": "Constance",
-    "tier": "playsoon"
-  },
-  {
-    "title": "MIO: Memories in Orbit",
     "tier": "playsoon"
   },
   {

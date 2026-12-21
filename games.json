@@ -189,7 +189,7 @@
   },
   {
     "title": "The Legend of Zelda: Ocarina of Time",
-    "tier": "like"
+    "tier": "really-like"
   },
   {
     "title": "Undertale Yellow",
@@ -1711,6 +1711,10 @@
     "title": "Ori and the Will of the Wisps (M)",
     "tier": "onhold"
   },
+    {
+    "title": "Cairn DLC",
+    "tier": "current"
+  },
   {
     "title": "Unboxing the Cryptic Killer (M)",
     "tier": "playsoonM"
@@ -1721,7 +1725,7 @@
   },
     {
     "title": "Ocarina of Time Remake",
-    "tier": "playsoon"
+    "tier": "current"
   },
       {
     "title": "Myst",

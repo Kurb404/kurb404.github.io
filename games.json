@@ -192,7 +192,7 @@
     "tier": "really-like"
   },
   {
-    "title": "The Legend of Zelda: Ocarina of Time",
+    "title": "The Legend of Zelda: Ocarina of Time '98/'26",
     "tier": "really-like"
   },
   {
@@ -1685,7 +1685,7 @@
   },
   {
     "title": "TLOZ: Majora's Mask",
-    "tier": "playsoon"
+    "tier": "current"
   },
   {
     "title": "Cyberpunk 2077",
@@ -1717,7 +1717,7 @@
   },
     {
     "title": "Cairn DLC",
-    "tier": "current"
+    "tier": "onhold"
   },
   {
     "title": "Unboxing the Cryptic Killer (M)",
@@ -1726,10 +1726,6 @@
   {
     "title": "The Talos Principle 1/2 (M)",
     "tier": "playsoonM"
-  },
-    {
-    "title": "Ocarina of Time Remake",
-    "tier": "current"
   },
       {
     "title": "Myst",

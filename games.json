@@ -1624,10 +1624,6 @@
     "tier": "comesoon"
   },
   {
-    "title": "Greetings from El Rey",
-    "tier": "comesoon"
-  },
-  {
     "title": "Human Fall Flat 2",
     "tier": "comesoonM"
   },
@@ -1696,14 +1692,6 @@
     "tier": "tasty"
   },
   {
-    "title": "High on Life",
-    "tier": "playsoon"
-  },
-  {
-    "title": "Expedition 33",
-    "tier": "playsoon"
-  },
-  {
     "title": "Yakuza Kiwami",
     "tier": "playsoon"
   },
@@ -1733,7 +1721,7 @@
   },
       {
     "title": "Myst",
-    "tier": "playsoon"
+    "tier": "tasty"
   },
         {
     "title": "Wheelmates",
@@ -1747,17 +1735,9 @@
     "title": "Travellers Rest (U)",
     "tier": "comesoonSD"
   },
-  {
-    "title": "The Enigma Cases",
-    "tier": "comesoonM"
-  },
     {
     "title": "Screenbound",
     "tier": "comesoon"
-  },
-      {
-    "title": "Replaced",
-    "tier": "playsoon"
   },
       {
     "title": "How to Fish",

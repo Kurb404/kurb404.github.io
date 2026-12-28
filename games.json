@@ -17,7 +17,7 @@
   },
         {
     "title": "The Long Dark (C)",
-    "tier": "current"
+    "tier": "onhold"
   },
   {
     "title": "Baba is You",
@@ -73,8 +73,9 @@
   },
     {
     "title": "Pikmin 4",
-    "tier": "playsoon"
+    "tier": "current"
   },
+  
   {
     "title": "Eastward",
     "tier": "really-like"
@@ -87,8 +88,24 @@
     "title": "Journey",
     "tier": "really-like"
   },
+    {
+    "title": "Donkey Kong: Tropical Freeze",
+    "tier": "playsoon"
+  },
+      {
+    "title": "Donkey Kong: Bananza",
+    "tier": "playsoon"
+  },
+    {
+    "title": "TLOZ: Echoes of Wisdom",
+    "tier": "playsoon"
+  },
   {
     "title": "Mario Sports Mix",
+    "tier": "like"
+  },
+    {
+    "title": "TLOZ: Link's Awakening",
     "tier": "like"
   },
   {
@@ -1685,7 +1702,7 @@
   },
   {
     "title": "TLOZ: Majora's Mask",
-    "tier": "current"
+    "tier": "really-like"
   },
   {
     "title": "Cyberpunk 2077",
